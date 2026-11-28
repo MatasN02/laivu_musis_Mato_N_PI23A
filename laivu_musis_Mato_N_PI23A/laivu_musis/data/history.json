@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-11-28 13:30",
+    "difficulty": "medium",
+    "result": "won",
+    "shots": 58,
+    "hits": 20,
+    "accuracy": 34.5,
+    "ai_shots": 53,
+    "duration": 86,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-11-28 13:32",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 70,
+    "hits": 20,
+    "accuracy": 28.6,
+    "ai_shots": 68,
+    "duration": 91,
+    "manual": true,
+    "extra_turn": true
+  }
+]
