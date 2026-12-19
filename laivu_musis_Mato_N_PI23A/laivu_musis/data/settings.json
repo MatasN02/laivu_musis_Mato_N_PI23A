@@ -1,0 +1,8 @@
+{
+  "extra_turn": true,
+  "delay_index": 1,
+  "sound": true,
+  "animations": true,
+  "language": "lt",
+  "fullscreen": false
+}
