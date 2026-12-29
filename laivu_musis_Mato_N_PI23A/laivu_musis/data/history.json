@@ -1,0 +1,110 @@
+[
+  {
+    "date": "2026-11-28 13:30",
+    "difficulty": "medium",
+    "result": "won",
+    "shots": 58,
+    "hits": 20,
+    "accuracy": 34.5,
+    "ai_shots": 53,
+    "duration": 86,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-11-28 13:32",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 70,
+    "hits": 20,
+    "accuracy": 28.6,
+    "ai_shots": 68,
+    "duration": 91,
+    "manual": true,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-13 10:54",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 78,
+    "hits": 20,
+    "accuracy": 25.6,
+    "ai_shots": 77,
+    "duration": 131,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-13 11:03",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 52,
+    "hits": 20,
+    "accuracy": 38.5,
+    "ai_shots": 46,
+    "duration": 95,
+    "manual": true,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-17 12:40",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 65,
+    "hits": 20,
+    "accuracy": 30.8,
+    "ai_shots": 64,
+    "duration": 101,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-19 15:15",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 53,
+    "hits": 20,
+    "accuracy": 37.7,
+    "ai_shots": 43,
+    "duration": 78,
+    "manual": true,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-22 14:00",
+    "difficulty": "medium",
+    "result": "won",
+    "shots": 59,
+    "hits": 20,
+    "accuracy": 33.9,
+    "ai_shots": 49,
+    "duration": 100,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-22 14:16",
+    "difficulty": "hard",
+    "result": "won",
+    "shots": 73,
+    "hits": 20,
+    "accuracy": 27.4,
+    "ai_shots": 71,
+    "duration": 99,
+    "manual": false,
+    "extra_turn": true
+  },
+  {
+    "date": "2026-12-22 14:24",
+    "difficulty": "medium",
+    "result": "won",
+    "shots": 76,
+    "hits": 20,
+    "accuracy": 26.3,
+    "ai_shots": 74,
+    "duration": 104,
+    "manual": false,
+    "extra_turn": true
+  }
+]
